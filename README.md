@@ -24,7 +24,6 @@ A curated list of awesome job seeking resources
 * [ycombinator](https://news.ycombinator.com/jobs)
 * [AI Gig Scout](https://aigigscout.com) - Free listing site for remote AI training, data annotation and evaluation gigs.
 
-
 ### Curated Job Lists
 
 * [awesome-internships](https://github.com/lodthe/awesome-internships?tab=readme-ov-file#where-to-apply)
