@@ -20,6 +20,7 @@ A curated list of awesome job seeking resources
 * [Jobs in JS](https://jobsinjs.com/)
 * [seek](https://seek.com/)
 * [tealhq](https://www.tealhq.com/)
+* [Tivrin](https://tivrin.com/)
 * [weworkremotely](https://weworkremotely.com/)
 * [ycombinator](https://news.ycombinator.com/jobs)
 
