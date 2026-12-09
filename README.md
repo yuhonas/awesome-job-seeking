@@ -142,6 +142,7 @@ Use with care & for inspiration
 * [Payscale](https://www.payscale.com/) - Comprehensive salary market data.
 * [Salary.com](https://www.salary.com/) - Detailed salary comparison and compensation data.
 * [WageLark](https://wagelark.com/) - Free salary guides sourced from U.S. BLS government wage data, with a percentile tool to see where a given pay figure falls within an occupation's real range. No signup required.
+* [Digital Marketing Salary Calculator for India](https://digitalscholar.in/blog/digital-marketing-salary-in-india/#salary-calculator) - Free tool for checking pay estimates by role, city and experience and comparing an offer with 136 recorded first-party placement offers. The comparison sample comes from one training provider.
 
 ## 🙌 Would like to Contribute?
 
