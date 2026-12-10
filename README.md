@@ -22,6 +22,7 @@ A curated list of awesome job seeking resources
 * [tealhq](https://www.tealhq.com/)
 * [weworkremotely](https://weworkremotely.com/)
 * [ycombinator](https://news.ycombinator.com/jobs)
+* [Green Jobs HQ](https://greenjobshq.com/) - Live climate, clean-energy and sustainability jobs worldwide, filterable by sector, country, remote status and salary. Free, no account.
 
 ### Curated Job Lists
 
