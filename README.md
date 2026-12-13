@@ -22,8 +22,7 @@ A curated list of awesome job seeking resources
 * [tealhq](https://www.tealhq.com/)
 * [weworkremotely](https://weworkremotely.com/)
 * [ycombinator](https://news.ycombinator.com/jobs)
-
-* [HeyRole](https://heyrole.ai) - Free remote-job browsing with location, role and seniority filters, original application links and an optional AI job-search assistant. Geographic eligibility is shown from each posting rather than assumed to be worldwide.
+* [remoteYes](https://remoteyes.io) - Browse remote jobs for free by country, role and seniority, then check location requirements in the original postings.
 
 ### Curated Job Lists
 
