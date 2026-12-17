@@ -142,6 +142,7 @@ Use with care & for inspiration
 * [Payscale](https://www.payscale.com/) - Comprehensive salary market data.
 * [Salary.com](https://www.salary.com/) - Detailed salary comparison and compensation data.
 * [WageLark](https://wagelark.com/) - Free salary guides sourced from U.S. BLS government wage data, with a percentile tool to see where a given pay figure falls within an occupation's real range. No signup required.
+* [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open-access Vietnam healthcare job directory paired with a free bilingual Vietnam salary, social-insurance (BHXH/BHYT/BHTN), and PIT calculator plus zero-auth MCP server (`healthvietnam.com/jobs`).
 
 ## 🙌 Would like to Contribute?
 
