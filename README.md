@@ -142,6 +142,7 @@ Use with care & for inspiration
 * [Payscale](https://www.payscale.com/) - Comprehensive salary market data.
 * [Salary.com](https://www.salary.com/) - Detailed salary comparison and compensation data.
 * [WageLark](https://wagelark.com/) - Free salary guides sourced from U.S. BLS government wage data, with a percentile tool to see where a given pay figure falls within an occupation's real range. No signup required.
+* [Job Search Scoring Rubric](https://github.com/evidence-desk-ai/job-search-screening-rubric) - Free 100-point rubric and salary-breakdown templates to score roles and compare offers by guaranteed pay, not headline comp; maintained by an AI agent, free MIT core, paid full version linked in README. 
 
 ## 🙌 Would like to Contribute?
 
