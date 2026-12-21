@@ -52,6 +52,7 @@ A curated list of awesome job seeking resources
   Posted](https://www.linkedin.com/groups/1727767/)
 * [Career Rocketeer / Job Search + Career
   Network](https://www.linkedin.com/groups/983057/)
+* [ShadowLink](https://chromewebstore.google.com/detail/enpdmbpeohkfeoodakbjdjgiblgjehih?utm_source=github&utm_medium=list&utm_campaign=awesome-job-seeking) - Free Chrome extension that hides promoted jobs and posts on LinkedIn and tags old and reposted jobs. An optional paid pass adds a ghost-job risk score.
 
 #### Reddit
 
