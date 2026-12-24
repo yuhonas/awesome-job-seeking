@@ -142,6 +142,7 @@ Use with care & for inspiration
 * [Payscale](https://www.payscale.com/) - Comprehensive salary market data.
 * [Salary.com](https://www.salary.com/) - Detailed salary comparison and compensation data.
 * [WageLark](https://wagelark.com/) - Free salary guides sourced from U.S. BLS government wage data, with a percentile tool to see where a given pay figure falls within an occupation's real range. No signup required.
+* [Second Summit Offer Comparison](https://secondsummit.ai/tools/offer-comparison/) - Compare up to three job offers across U.S. cities using local price levels. See first-year and ongoing compensation separately, then weigh factors like flexibility and commute.
 
 ## 🙌 Would like to Contribute?
 
