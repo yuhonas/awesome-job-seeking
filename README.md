@@ -118,6 +118,7 @@ Use with care & for inspiration
 * [Jobloo](https://jobloo.co/) - AI-powered job search and application platform with 1.3M+ jobs. Finds relevant opportunities, tailors resumes and cover letters, and helps candidates apply faster.
 * [JobNavigator](https://github.com/vesaias/JobNavigator) - Self-hosted interactive job search automation: scrapes career pages and job boards, scores listings against your CV using AI, tailors resumes per job, and tracks applications with Gmail and Telegram integration.
 * [simplify.jobs](https://simplify.jobs/)
+* [Hiring Manager Finder](https://peoplesearch.im/tools/hiring-manager-finder) - Enter the job you applied for and see the one person most likely hiring for it, why, and whether that is likely or only a guess. Seeing it is free, and a free account opens five people with their work emails, no card.
 
 ## 🎤 Interview
 
