@@ -22,6 +22,7 @@ A curated list of awesome job seeking resources
 * [tealhq](https://www.tealhq.com/)
 * [weworkremotely](https://weworkremotely.com/)
 * [ycombinator](https://news.ycombinator.com/jobs)
+* [RemOtter Jobs](https://t.me/RemOtterJobs) - Free public Telegram channel with international tech and digital job openings. Follow the original vacancy link to apply; the separate personalized alert bot is optional and paid after its trial.
 
 ### Curated Job Lists
 
