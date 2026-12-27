@@ -79,6 +79,7 @@ A curated list of awesome job seeking resources
 * [ResumeOrbitz](https://resumeorbitz.com) - Free resume builder with AI-generated content, an ATS score checker, and 150+ templates, with no paywall or watermark.
 * [resumeworded](https://resumeworded.com/results-v2)
 * [FoundRole Resume Checker](https://www.foundrole.com/resume-checker) - Shows what an ATS parser actually reads off your resume: detected job title, years of experience, recognized skills, sections and contact details, plus what it loses. Deterministic, so the same resume always returns the same result. Free, no scoring gimmicks.
+* [KeyTally](https://keytally.netlify.app/) - Free Chrome extension that checks your resume against a job posting's keywords right on the job page. Your resume is never uploaded and the extension makes zero network calls, so the check runs entirely in your browser.
 
 ### AI Assistants & Prompts
 
