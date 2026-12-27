@@ -22,6 +22,8 @@ A curated list of awesome job seeking resources
 * [tealhq](https://www.tealhq.com/)
 * [weworkremotely](https://weworkremotely.com/)
 * [ycombinator](https://news.ycombinator.com/jobs)
+* [k12.careers](https://k12.careers/) - K-12 teaching and school jobs across Canada, by province, city and subject.
+* [VitalHires](https://vitalhires.io/) - Healthcare jobs across Canada (nursing, allied health, dental, lab), by province, city and specialty.
 
 ### Curated Job Lists
 
