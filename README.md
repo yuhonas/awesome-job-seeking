@@ -52,6 +52,7 @@ A curated list of awesome job seeking resources
   Posted](https://www.linkedin.com/groups/1727767/)
 * [Career Rocketeer / Job Search + Career
   Network](https://www.linkedin.com/groups/983057/)
+* [clinko.ai](https://clinko.ai/en/tools/linkedin-connection-request-generator) - Draft a short LinkedIn invitation to a recruiter or an alum and check its length. Free to use without an account.
 
 #### Reddit
 
