@@ -22,6 +22,7 @@ A curated list of awesome job seeking resources
 * [tealhq](https://www.tealhq.com/)
 * [weworkremotely](https://weworkremotely.com/)
 * [ycombinator](https://news.ycombinator.com/jobs)
+* [JobList.io](https://joblist.io/) - Job search site with listings across industries and 12 profession-specific job boards, including remote jobs and salary information.
 
 ### Curated Job Lists
 
