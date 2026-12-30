@@ -22,6 +22,7 @@ A curated list of awesome job seeking resources
 * [tealhq](https://www.tealhq.com/)
 * [weworkremotely](https://weworkremotely.com/)
 * [ycombinator](https://news.ycombinator.com/jobs)
+* [Remotely Scaled](https://remotelyscaled.com/) - Free remote jobs read daily from companies' own careers sites, with direct employers only and no staffing agencies. The site also offers free aptitude tests.
 
 ### Curated Job Lists
 
