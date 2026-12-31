@@ -22,6 +22,7 @@ A curated list of awesome job seeking resources
 * [tealhq](https://www.tealhq.com/)
 * [weworkremotely](https://weworkremotely.com/)
 * [ycombinator](https://news.ycombinator.com/jobs)
+* [Remoet](https://www.remoet.dev/) - Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters.
 
 ### Curated Job Lists
 
