@@ -89,6 +89,7 @@ tuning your resume
 * [claude.ai](https://claude.ai/)
 * [gemini](https://gemini.google.com/)
 * [meta.ai](https://www.meta.ai/)
+* [Résumé job match](https://github.com/thejobsapi/skills/tree/main/skills/resume-job-match) - Compare a résumé against a job description locally. Match each requirement to a specific example and flag gaps without inventing experience.
 
 #### Prompt Templates
 
