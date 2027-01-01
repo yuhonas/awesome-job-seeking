@@ -22,6 +22,7 @@ A curated list of awesome job seeking resources
 * [tealhq](https://www.tealhq.com/)
 * [weworkremotely](https://weworkremotely.com/)
 * [ycombinator](https://news.ycombinator.com/jobs)
+* [FreshRemoteRoles](https://freshremoteroles.com/) - Find jobs checked for fully remote work and apply directly on the employer's site.
 
 ### Curated Job Lists
 
